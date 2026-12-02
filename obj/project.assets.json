@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\git\\AdventOfCode2026\\AadventOfCode2026\\AadventOfCode2026\\AadventOfCode2026.csproj",
+      "projectUniqueName": "C:\\git\\AadventOfCode2026\\AadventOfCode2026.csproj",
       "projectName": "AadventOfCode2026",
-      "projectPath": "C:\\git\\AdventOfCode2026\\AadventOfCode2026\\AadventOfCode2026\\AadventOfCode2026.csproj",
+      "projectPath": "C:\\git\\AadventOfCode2026\\AadventOfCode2026.csproj",
       "packagesPath": "C:\\Users\\nbradnanska\\.nuget\\packages\\",
-      "outputPath": "C:\\git\\AdventOfCode2026\\AadventOfCode2026\\AadventOfCode2026\\obj\\",
+      "outputPath": "C:\\git\\AadventOfCode2026\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

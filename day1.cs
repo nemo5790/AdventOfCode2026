@@ -1,13 +1,8 @@
-using System;
-using System.IO;
-using System.Linq;
-
-public class Day1
+public static partial class Days
 {
-    private static readonly string inputFile = "day1.txt";
-    public static void First()
+    public static void Day1First()
     {
-        var ids = File.ReadAllText(inputFile)
+        var ids = ReadInput(1)
             .Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries)
             .Select(long.Parse);
 
@@ -20,9 +15,10 @@ public class Day1
 
         Console.WriteLine(result);
     }
-    public static void Second()
+
+    public static void Day1Second()
     {
-        var ids = File.ReadAllText(inputFile)
+        var ids = ReadInput(1)
             .Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries)
             .Select(long.Parse);
 
